@@ -33,6 +33,11 @@ _Categoriseer de stappen(labels aanmaken)_
 
 Welke labels heb ik nodig? 
 
+_Tijdsduur van de taken_
+
+_Bepaal de volgorde van de taken(MoSCoW-methode)_
+
+
 📅 DONDERDAG 25/04
 
 
