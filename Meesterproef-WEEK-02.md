@@ -26,6 +26,9 @@ _Deadline_
 
 _Taken aanmaken_
 
+<img width="600" alt="Screenshot 2024-05-23 at 14 24 24" src="https://github.com/mcphendriks/Portfolio/assets/106346778/c7ed9af9-e9fd-44fb-8ccd-864d2ba21d6d">
+
+
 _Categoriseer de stappen(labels aanmaken)_
 
 📅 DONDERDAG 25/04
