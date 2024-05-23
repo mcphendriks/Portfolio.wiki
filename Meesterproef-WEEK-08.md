@@ -1,0 +1,1 @@
+[Meesterproef WEEK 02](https://github.com/mcphendriks/wogo/wiki/Meesterproef-WEEK-02)
