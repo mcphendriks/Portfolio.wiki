@@ -31,6 +31,8 @@ _Taken aanmaken_
 
 _Categoriseer de stappen(labels aanmaken)_
 
+Welke labels heb ik nodig? 
+
 📅 DONDERDAG 25/04
 
 
