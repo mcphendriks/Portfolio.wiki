@@ -1,3 +1,12 @@
+_Working 2 days a week at this project_
 
-WOENSDAG 08/05
-DONDERDAG 09/05
+**📅 MAANDAG 06/05 T/M VRIJDAG 10/05**
+
+
+📅 WOENSDAG 08/05
+
+📅 DONDERDAG 09/05
+
+
+
+
