@@ -34,6 +34,7 @@ _Categoriseer de stappen(labels aanmaken)_
 Welke labels heb ik nodig? 
 
 _Tijdsduur van de taken_
+Ik werk 2 dagen per week aan het project en totaal 16uur.
 
 _Bepaal de volgorde van de taken(MoSCoW-methode)_
 
