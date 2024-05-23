@@ -26,7 +26,7 @@ _Deadline_
 
 _Taken aanmaken_
 
-
+_Categoriseer de stappen(labels aanmaken)_
 
 📅 DONDERDAG 25/04
 
