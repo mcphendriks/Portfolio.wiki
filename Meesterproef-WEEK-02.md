@@ -31,16 +31,19 @@ _Taken aanmaken_
 
 _Categoriseer de stappen(labels aanmaken)_
 
-**Volgorde van taken labelen**
+**Werkwijze **
+1. Taken aan pages gelabeld
+2. Taken onderverdeel per DLC-fase
+3. Taken geprioriteerd 
+4. Uren gekoppeld per taken 
+5. Taken onderverdeel in de weken op basis van uren. 
+6. Taken toegewezen aan de werk dag. 
 
 <img width="1076" alt="Screenshot 2024-05-24 at 12 55 36" src="https://github.com/mcphendriks/Portfolio/assets/106346778/2c06a8d9-a003-4399-900a-8d1f644d20cc">
 
 **Overzicht board**
 
 <img width="1000" alt="Screenshot 2024-05-24 at 12 55 46" src="https://github.com/mcphendriks/Portfolio/assets/106346778/277b01be-a9ce-43da-a651-c73bf900186d">
-
-
-Welke labels heb ik nodig? 
 
 _Tijdsduur van de taken_
 Ik werk 2 dagen per week aan het project en totaal 16uur.
