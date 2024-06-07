@@ -123,3 +123,9 @@ Invloed op Core Web Vitals:
 
 ```
 
+🔴  Wees Voorzichtig met Blocking Rendering!!!
+
+Redenen voor Voorzichtigheid:
+* LCP (Largest Contentful Paint): Het kan vertraagd worden, omdat het blokkeren van rendering de tijd vertraagt die nodig is om de belangrijkste inhoud weer te geven.
+* Gebruikerservaring: Het doel is om de gebruikerservaring te verbeteren, maar overmatig blokkeren kan leiden tot trage laadtijden, wat de ervaring juist verslechtert.
+* Prestatie-implicaties: Blokkeren kan invloed hebben op de algehele prestaties van de pagina, inclusief andere belangrijke * Web Vitals zoals CLS (Cumulative Layout Shift).
