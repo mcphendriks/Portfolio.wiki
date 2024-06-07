@@ -107,3 +107,12 @@ Astro bevat een fantastische documentatie met veel voorbeelden en handleidingen 
 
 
 
+Voor het opzetten van het Project heb ik onderstaande link gebruikt, omdat ik dit qua beschrijving het fijnste vond. Daarnaast heb ik ook een voorbeeld erbij gepakt van de officiële sanity-webpage, de sanity-astro-blog.
+[Link naar how-to-use-sanity-cms-with-astro ->](https://developers.netlify.com/guides/how-to-use-sanity-cms-with-astro/#:~:text=Sanity%20and%20Astro,need%20for%20client%2Dside%20JavaScript.)
+
+### Materiaal:
+* [Link naar voorbeeld sanity-astro-blog](https://www.sanity.io/guides/sanity-astro-blog)
+* [Link naar Reddit ->](https://www.reddit.com/r/astrojs/comments/1bzc1oe/anyone_using_astro_sanityio/)
+
+
+
