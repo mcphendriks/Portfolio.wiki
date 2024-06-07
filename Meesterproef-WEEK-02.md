@@ -51,7 +51,10 @@ Ik werk 2 dagen per week aan het project en totaal 16uur.
 _Bepaal de volgorde van de taken(MoSCoW-methode)_
 
 
+## Waarom kies ik voor Astro?
 📅 DONDERDAG 25/04
+
+Voor mijn Meesterproef heb ik besloten mijn portfolio te bouwen met Astro als frontend framework. Deze keuze is gemaakt na grondig onderzoek en reflectie op mijn persoonlijke leerdoelen en de toekomst van webontwikkeling. Hieronder licht ik mijn redenen voor deze keuze toe.
 
 
 
