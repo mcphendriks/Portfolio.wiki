@@ -2,20 +2,68 @@
 
 ### At [Google I/O 2024](https://io.google/2024/),the next step for view transitions: cross-document view transitions for multi-page applications (MPA).
 
-Cross-document view transitions zorgen voor soepele overgangen tussen verschillende pagina's in een multi-page applicatie. Dit betekent dat je niet je hele webapplicatie hoeft te veranderen in een single-page applicatie.
-
-Met view transitions kun je vloeiende "app-like" overgangen tussen webpagina's maken zonder haperingen of onderbrekingen.
-
-_Welke benadering of framework je ook gebruikt, het komt neer op één regel JavaScript:_ 
-
-```
-document.startViewTransition.
-```
+Met view transitions kun je vloeiende "app-like" overgangen tussen webpagina's maken zonder haperingen of onderbrekingen.Cross-document view transitions zorgen voor soepele overgangen tussen verschillende pagina's in een multi-page applicatie. Dit betekent dat je niet je hele webapplicatie hoeft te veranderen in een single-page applicatie.
 
 ## SPA? 
 Een korte samenvatting geven van view transitions binnen hetzelfde document voor single-page applicaties.
 
 
-## MPA
+_Welke benadering of framework je ook gebruikt, het komt neer op één regel JavaScript:_ 
 
+```
+document.startViewTransition.
+
+```
+### SCHETS
+<img width="300" alt="Screenshot 2024-06-07 at 14 57 38" 
+ src="https://github.com/mcphendriks/Portfolio/assets/106346778/429d958d-9fe9-4419-b8a1-45519eb5f0f7">
+
+De browser start document.startViewTransition, maakt  automatische maakt foto's van elementen met een speciale CSS-eigenschap. Er wordt een nieuwe snapshot gemaakt van de bijgewerkte elementen, deze snapchots worden geranktschikt in een boom van peusdo-element met behulp van CSS-animations. De oude fotos veranderen geleidelijk van positite en grootte.
+
+### OUD
+<img width="400" alt="Screenshot 2024-06-07 at 14 57 38" src="https://github.com/mcphendriks/Portfolio/assets/106346778/e2f2e40e-1f34-4bc9-862b-ebe2ffafa711">
+
+<img width="300" alt="Screenshot 2024-06-07 at 15 07 28" src="https://github.com/mcphendriks/Portfolio/assets/106346778/b554c856-ccca-45e4-b98a-58398f2e4fcd">
+
+### NEW 
+<img width="400" alt="Screenshot 2024-06-07 at 15 07 49" src="https://github.com/mcphendriks/Portfolio/assets/106346778/8ca300e0-3ce7-4ac5-bdb2-2e882bc0669f">
+
+
+
+
+
+## MPA - Cross Document view transition
+
+View Transitions, namelijk cross-document view transitionsbetekent overgangen tussen verschillende pagina's op dezelfde origin (de combinatie van schema, hostnaam en poort moet hetzelfde zijn). Cross-document betekent navigeren van de ene pagina naar de andere binnen dezelfde website.
+
+<img width="586" alt="Screenshot 2024-06-07 at 15 21 18" src="https://github.com/mcphendriks/Portfolio/assets/106346778/216e4e0c-9a8a-4f98-9f4d-d59f5dd189c8">
+
+Voorbeeld:
+* Zelfde Origin: Je kunt overgangen maken tussen pagina's met dezelfde schema, hostnaam en poort.
+* Cross-Origin: Je kunt geen overgangen maken tussen pagina's met verschillende origins, zelfs als ze op dezelfde site staan.
  
+Voorbeeld:
+* Toegestane Overgang: https://example.com/page1 naar https://example.com/page2 (zelfde origin).
+* Niet Toegestane Overgang: https://example.com/page1 naar https://sub.example.com/page2 (verschillende origins).
+
+
+<img width="522" alt="Screenshot 2024-06-07 at 15 23 05" src="https://github.com/mcphendriks/Portfolio/assets/106346778/f18587e8-39d0-4440-b801-32e4ba2066e1">
+
+**Eenvoudige Uitleg van Cross-Document View Transitions**
+1. Snapchots Maken:
+
+De browser maakt snapshots van elementen met een unieke view transition naam op zowel de oude als de nieuwe pagina.
+2. Update van de DOM:
+
+Terwijl de DOM wordt bijgewerkt, worden de snapshots genomen om de huidige staat vast te leggen.
+
+3. Animatie:
+
+De snapshots worden gerangschikt in een boomstructuur van pseudo-elementen.
+CSS-animaties zorgen ervoor dat deze snapshots vloeiend overgaan van de oude naar de nieuwe staat.
+
+Bij cross-document view transitions hoef je document.startViewTransition niet meer aan te roepen om de overgang te starten. In plaats daarvan wordt de overgang geactiveerd door navigatie van de ene pagina naar de andere binnen dezelfde origin, meestal door **een link klik**. Er is geen API-aanroep nodig om de overgang te starten.
+
+<img width="370" alt="Screenshot 2024-06-07 at 15 38 09" src="https://github.com/mcphendriks/Portfolio/assets/106346778/cc538980-78f6-403f-8441-744dc2bda547">
+
+
