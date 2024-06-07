@@ -105,14 +105,23 @@ Astro bevat een fantastische documentatie met veel voorbeelden en handleidingen 
 
 ## Waarom kies ik voor Astro & Sanity?
 
+1. Kostenoverwegingen:
+Toekomstige Prijsstijgingen: Ik heb gelezen dat Contentful mogelijk duurder wordt en waarschijnlijk extra kosten gaat inhouden in de toekomst. 
+
+5. Toekomstige Overstapmogelijkheden:
+Consistente Ervaring: Omdat ik overweeg om mijn andere website in de toekomst ook naar Sanity te migreren, zorgt het nu kiezen voor Sanity voor mijn portfolio voor een consistente ervaring. Dit maakt 
 
 
 Voor het opzetten van het Project heb ik onderstaande link gebruikt, omdat ik dit qua beschrijving het fijnste vond. Daarnaast heb ik ook een voorbeeld erbij gepakt van de officiële sanity-webpage, de sanity-astro-blog.
 [Link naar how-to-use-sanity-cms-with-astro ->](https://developers.netlify.com/guides/how-to-use-sanity-cms-with-astro/#:~:text=Sanity%20and%20Astro,need%20for%20client%2Dside%20JavaScript.)
 
 ### Materiaal:
+* [Link naar compare/sanity-vs-contentful ->](https://www.g2.com/compare/sanity-vs-contentful)
 * [Link naar voorbeeld sanity-astro-blog](https://www.sanity.io/guides/sanity-astro-blog)
 * [Link naar Reddit ->](https://www.reddit.com/r/astrojs/comments/1bzc1oe/anyone_using_astro_sanityio/)
+
+
+# Wat wil ik uit de github API halen? 
 
 
 
