@@ -1,3 +1,42 @@
+# Cyd: Animations: 
+
+### Waarom animatie gebruiken in UX/UI design?
+📉 1. Kortere aandachtsspanne van gebruikers:
+Mensen hebben tegenwoordig een kortere aandachtsspanne en zijn gewend aan constante stimulatie. Animaties kunnen helpen om de aandacht van gebruikers vast te houden en hen betrokken te houden.
+
+🗣️ 2. Communicatie en begeleiding:
+Animaties kunnen fungeren als een communicatiemiddel tussen de ontwerper en de gebruiker. Ze kunnen helpen om gebruikers intuïtief door een website of applicatie te leiden.
+
+🎉 3.  Entertainment en gemak:
+Animaties kunnen een saaie en repetitieve taak interessanter maken en kunnen het verschil maken tussen een gebruiker die op de website blijft of wegklikt.
+
+### Wanneer en waar animatie gebruiken?
+⏳ 1.  Laadschermen:
+Laadschermen zijn een veelvoorkomende plek voor animaties. Ze informeren de gebruiker dat de pagina aan het laden is en kunnen tegelijkertijd vermakelijk zijn. Bijvoorbeeld, een animatie van een pizza die wordt gemaakt voor een restaurantwebsite.
+
+🖱️ 2. Hover-animaties:
+Hover-animaties laten zien dat een element klikbaar is. Voeg kleur of een interessant detail toe om de hover-animatie aantrekkelijker te maken.
+
+🏞️  3. Hero-afbeeldingen:
+Hero-afbeeldingen zijn vaak het eerste wat bezoekers zien op een website. Een geanimeerde hero-afbeelding kan helpen om de aandacht van de gebruiker vast te houden en een verhaal te vertellen over het merk.
+
+🔍 4. Micro-interacties:
+Micro-interacties zijn kleine, maar betekenisvolle details die een vleugje plezier aan het ontwerp toevoegen. Denk aan de hartjes die oplichten op Twitter of de bewegende interactieknoppen op Facebook.
+
+### Hoe animatie gebruiken?
+⚙️ 1. Libary of nieuwe features voor animatie:
+
+💡 Brainstormen:
+Voordat je beslist wat je gaat animeren en hoe, is het belangrijk om te brainstormen. Bespreek ideeën met vrienden, collega's en doorzoek het internet voor inspiratie.
+
+### Samenvatting
+Gebruik animatie om de betrokkenheid van gebruikers te vergroten en een merk uniek te maken.
+Gebruik het om creativiteit te stimuleren en jezelf op een slimme en grappige manier uit te drukken in verschillende segmenten van de website.
+Ontwerp de animatie in een stijl die aansluit bij de kern van je doelgroep.
+Animaties kunnen helpen om bezoekers te informeren of een verhaal te vertellen.
+Er zijn verschillende softwareopties beschikbaar, afhankelijk van je behoeften en kennisniveau.
+
+
 # **View Transition API**
 
 ### At [Google I/O 2024](https://io.google/2024/),the next step for view transitions: cross-document view transitions for multi-page applications (MPA).
