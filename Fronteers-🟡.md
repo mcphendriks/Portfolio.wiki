@@ -1,4 +1,4 @@
-# Cyd: Animations: 
+# Talk Cyd Making Animations 
 
 ### Waarom animatie gebruiken in UX/UI design?
 📉 1. Kortere aandachtsspanne van gebruikers:
