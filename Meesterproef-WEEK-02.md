@@ -121,7 +121,10 @@ Voor het opzetten van het Project heb ik onderstaande link gebruikt, omdat ik di
 * [Link naar Reddit ->](https://www.reddit.com/r/astrojs/comments/1bzc1oe/anyone_using_astro_sanityio/)
 
 
-# Wat wil ik uit de github API halen? 
+##  Wat wil ik uit de github API halen? 
+
+
+### Materiaal: 
 
 
 
