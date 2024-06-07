@@ -66,4 +66,60 @@ Bij cross-document view transitions hoef je document.startViewTransition niet me
 
 <img width="370" alt="Screenshot 2024-06-07 at 15 38 09" src="https://github.com/mcphendriks/Portfolio/assets/106346778/cc538980-78f6-403f-8441-744dc2bda547">
 
+#### Nieuwe Methode:
+*  CSS-regel: Gebruik @view-transition om overgangen in te schakelen.
+
+*  Instelling: Zet de navigatie descriptor op auto.
+*  Aanpassen van Overgangen:
+
+Nieuwe Evenementen:
+*  pageswap: Gebeurt vlak voor het laatste frame van de oude pagina wordt gerenderd.
+* pagereveal: Gebeurt wanneer de nieuwe pagina voor het eerst wordt gerenderd.
+
+Voorbeelden:
+* pageswap:
+
+Gebruik: Voer laatste wijzigingen uit voor snapshots worden gemaakt.
+Voorbeeld: Geef een specifiek element een view transition naam.
+
+* pagereveal:
+
+Gebruik: Voer JavaScript uit bij het eerste renderen van de nieuwe pagina.
+Voorbeeld: Pas de presentatie aan op basis van de nieuwe URL.
+
+
+#### 1. Renderen Uitstellen:
+
+* Soms wil je wachten met het renderen van een pagina totdat een bepaald element aanwezig is in de nieuwe DOM om flitsen te voorkomen en stabiliteit te waarborgen.
+* Meta Tag: Gebruik een meta-tag in de head van je pagina om dit te definiëren.
+Invloed op Core Web Vitals:
+
+```
+<meta name="view-transition" content="wait-for-element-id">
+
+```
+
+* LCP (Largest Contentful Paint): Kan vertraging oplopen door het uitstellen van de weergave.
+
+* CLS (Cumulative Layout Shift): Kan verbeteren doordat je instabiele tussenliggende layout-toestanden vermijdt.
+
+* INP (Interaction to Next Paint): Zou niet veel moeten veranderen omdat gebruikers meestal niet interageren tijdens overgangen.
+
+
+#### Pre-rendering:
+
+* Speculation Rules API: Gebruik deze API om pagina's vooraf te laden voor snellere laadtijden.
+* Snippet: Voeg een snippet toe aan je pagina's om te starten met pre-rendering.
+* Vergelijking: Pagina's met pre-rendering presteren beter dan zonder.
+
+```
+<script type="speculationrules">
+{
+  "prefetch": [
+    { "source": "list", "urls": ["/page2", "/page3"] }
+  ]
+}
+</script>
+
+```
 
