@@ -20,9 +20,66 @@ Beschrijving: De homepagina van Astro haalt gegevens op van Sanity en toont ze i
 Beschrijving: Bij het klikken op een kaart wordt de detailpagina geladen met specifieke gegevens van het product.
 4. Gegevensstroom
 Beschrijving: De gegevensstroom begint bij het Sanity schema, waarna de gegevens worden opgehaald door de Astro homepagina en vervolgens worden getoond op de detailpagina.
-Voorbeeldcode
-Sanity Schema
+
 Sanity Schema Definiëren:
+
+```
+import { defineField, defineType } from 'sanity';
+
+export default defineType({
+  name: 'product',
+  title: 'Product',
+  type: 'document',
+  fields: [
+    defineField({
+      name: 'title',
+      title: 'Title',
+      type: 'string',
+    }),
+    defineField({
+      name: 'slug',
+      title: 'Slug',
+      type: 'slug',
+      validation: (Rule) => Rule.required(),
+      options: {
+        source: 'title',
+        maxLength: 96,
+      },
+    }),
+    defineField({
+      name: 'description',
+      title: 'Description',
+      type: 'text',
+    }),
+    defineField({
+      name: 'image',
+      title: 'Image',
+      type: 'image',
+      options: {
+        hotspot: true,
+      },
+    }),
+  ],
+});
+
+```
+
+Sanity Card 
+
+```
+// src/components/Card.astro
+---
+const { product } = Astro.props;
+---
+
+<article>
+  <h2>{product.title}</h2>
+  <img src={product.image} alt={product.title} />
+  <p>{product.description}</p>
+  <a href={`/products/${product.slug}`}>Read more</a>
+</article>
+
+```
 
 ### Materiaal: 
 * https://www.sanity.io/docs/sanity-studio
